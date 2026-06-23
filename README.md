@@ -214,3 +214,12 @@ Pendente
 → Preparando
 → Pronto
 → Entregue
+
+
+***DIAGRAMA DE CLASSES***
+<img width="1536" height="1024" alt="Diagrama definitivo" src="https://github.com/user-attachments/assets/814f6f4d-a8bd-4ea8-8819-123e2c3c627d" />
+
+
+***DIAGRAMA DE ESTADOS***
+<img width="1536" height="1024" alt="Copilot_20260622_193206" src="https://github.com/user-attachments/assets/9f97c471-d608-43d7-b8ac-0358a08bfd00" />
+
